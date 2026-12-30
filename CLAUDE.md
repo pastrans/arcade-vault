@@ -14,17 +14,6 @@ The app is still the untouched Create Next App scaffold (`app/`). The product to
 
 The project follows Spec Driven Design, based on the `/spec` and `/spec-impl` skills from https://github.com/Klerith/fernando-skills (install with `npx skills@latest add Klerith/fernando-skills`).
 
-## Commands
-
-```bash
-npm run dev                  # dev server on http://localhost:3000
-npm run build                # production build
-npm run start                # serve the production build
-npm run lint                 # ESLint (flat config)
-npx eslint app               # lint only the application code
-npx next typegen             # regenerate route types (PageProps, LayoutProps)
-npx tsc --noEmit             # type check
-```
 
 There is no test runner or test script.
 
